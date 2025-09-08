@@ -1,0 +1,47 @@
+.usuario-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.usuario-info {
+  text-decoration: none;
+  color: inherit;
+  flex: 1;
+}
+
+.usuario-actions button {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.usuario-actions .btn {
+  margin-left: 5px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.usuario-actions .btn-editar {
+  background-color: #3498db;
+  color: white;
+}
+
+.usuario-actions .btn-visualizar {
+  background-color: #7f8c8d;
+  color: white;
+}
+
+.usuario-actions .btn-excluir {
+  background-color: #e74c3c;
+  color: white;
+}

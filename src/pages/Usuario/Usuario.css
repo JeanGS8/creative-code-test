@@ -1,0 +1,98 @@
+/* Dashboard.css */
+
+/* Card do usuário */
+.usuario-card {
+  background-color: #ffffff; /* branco */
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Informações do usuário */
+.usuario-info p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+/* Container de endereços */
+.usuario-enderecos {
+  margin-top: 15px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+
+/* Cada endereço individual */
+.endereco-card {
+  background-color: #f4f4f4;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.endereco-card p {
+  margin: 2px 0;
+  font-size: 13px;
+  color: #34495e;
+}
+
+/* Área dos botões */
+.usuario-actions, .endereco-actions {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+/* Botões */
+.usuario-actions .btn-editar, .endereco-actions .btn-editar {
+  background-color: #3498db;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.usuario-actions .btn-excluir, .endereco-actions .btn-excluir {
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.usuario-actions .btn-editar:hover, .endereco-actions .btn-editar:hover,
+.usuario-actions .btn-excluir:hover, .endereco-actions .btn-excluir:hover {
+  opacity: 0.9;
+}
+
+/* Container do botão */
+.usuario-add-endereco {
+  margin: 20px 0; /* espaçamento entre usuário e endereços */
+  text-align: center; /* centraliza o botão horizontalmente */
+}
+
+/* Estilo do botão de criar endereço */
+.btn-criar-endereco {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #4CAF50; /* verde agradável */
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none; /* remove underline */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-criar-endereco:hover {
+  background-color: #45a049; /* efeito hover */
+}
+
+.btn-criar-endereco:active {
+  background-color: #3e8e41; /* efeito ao clicar */
+}

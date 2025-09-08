@@ -1,0 +1,43 @@
+/* Container do input */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+  width: 100%; /* deixa responsivo */
+}
+
+/* Label do input */
+.input-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #2c3e50;
+  font-size: 14px;
+}
+
+/* Input */
+.input-group input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Foco no input */
+.input-group input:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+/* Placeholder estilizado */
+.input-group input::placeholder {
+  color: #aaa;
+  font-style: italic;
+}
+
+/* Input desabilitado */
+.input-group input:disabled {
+  background-color: #f2f2f2;
+  cursor: not-allowed;
+}
